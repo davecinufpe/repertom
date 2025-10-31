@@ -11,7 +11,7 @@ import SwiftUI
 struct RepertomApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RepertomView()
         }
     }
 }
